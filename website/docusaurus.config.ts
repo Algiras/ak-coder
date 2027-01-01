@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'ak-coder',
   tagline: 'A hackable LLM agent harness for the terminal',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.svg',
 
   url: 'https://algiras.github.io',
   baseUrl: '/ak-coder/',
